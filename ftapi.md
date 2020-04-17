@@ -16,9 +16,25 @@ fires every time the userlist changes. callback returns entire userlist.
 ```
 // example users list data
 {
-  9FQwOAJ3ivPVo1o20NiRa4dbvdG3: {selectedList: "-Ltevq5Gl7NwBFTWEXJi", status: true, username: "Sodashop"},
-  FPSkbyoRxdMBpijIuYtFZrDAK852: {mod: true, selectedList: "-Lw_MjdU6bI9S4d6cL2O", status: true, username: "Andrew"},
-  LsEw02rY37dqP9lnCdLUsJuns9U2: {mod: true, selectedList: "0", status: true, supermod: true, username: "matt"},
-  OiJ7rcoNaNdvk3KlFGUJx1Fqjer2: {hostbot: true, mod: true, selectedList: "-LzYbBQbEZ1f5G4TKLWX", status: true, username: "jarvis"}
+  FPSkbyoRxdMBpijIuYtFZrDAK852: {
+                                  mod: true,
+                                  selectedList: "-Lw_MjdU6bI9S4d6cL2O",
+                                  status: true,
+                                  username: "Andrew"
+                                },
+  LsEw02rY37dqP9lnCdLUsJuns9U2: {
+                                  mod: true,
+                                  selectedList: "0",
+                                  status: true,
+                                  supermod: true,
+                                  username: "matt"
+                                },
+  OiJ7rcoNaNdvk3KlFGUJx1Fqjer2: {
+                                  hostbot: true,
+                                  mod: true,
+                                  selectedList: "-LzYbBQbEZ1f5G4TKLWX",
+                                  status: true,
+                                  username: "jarvis"
+                                 }
 }
 ```
