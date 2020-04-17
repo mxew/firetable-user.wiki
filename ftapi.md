@@ -1,4 +1,3 @@
-# ftapi
 ## getting started
 ### ftapi.init()
 
