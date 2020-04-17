@@ -91,7 +91,7 @@ Fires when user logs in, contains object with some data about user
 ### ftapi.actions.sendChat(txt, cardid [optional])
 ### ftapi.actions.switchList(listID)
 ### ftapi.actions.logOut(errorCallback)
-### ftapi.actions.logIn(errorCallback)
+### ftapi.actions.logIn(email, password, errorCallback)
 ### ftapi.actions.unbanUser(userid)
 ### ftapi.actions.banUser(userid)
 ### ftapi.actions.modUser(userid)
