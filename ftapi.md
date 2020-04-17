@@ -67,8 +67,8 @@ will fire if the hostbot sends out corrected tag info or play stats
 
 # actions
 ### ftapi.actions.sendChat(txt, cardid [optional])
-### ftapi.actions.logOut()
-### ftapi.actions.logIn()
+### ftapi.actions.logOut(errorCallback)
+### ftapi.actions.logIn(errorCallback)
 ### ftapi.actions.unbanUser()
 ### ftapi.actions.banUser()
 ### ftapi.actions.getCard(cardid, callback)
