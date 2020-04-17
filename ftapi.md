@@ -66,7 +66,7 @@ will fire if the hostbot sends out corrected tag info or play stats
 ### ftapi.events.on("authDisconnected", callback)
 
 # actions
-### ftapi.actions.sendChat(txt, cardid)
+### ftapi.actions.sendChat(txt, cardid [optional])
 ### ftapi.actions.logOut()
 ### ftapi.actions.logIn()
 ### ftapi.actions.unbanUser()
