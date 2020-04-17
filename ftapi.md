@@ -82,6 +82,7 @@ will fire if the hostbot sends out corrected tag info or play stats
 fires when the currently selected playlist is updated, or if a different playlist is selected
 callback contains the playlist
 ### ftapi.events.on("loggedIn", callback)
+Fires when user logs in, contains object with some data about user
 ### ftapi.events.on("loggedOut", callback)
 ### ftapi.events.on("authReconnected", callback)
 ### ftapi.events.on("authDisconnected", callback)
