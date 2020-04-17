@@ -51,4 +51,26 @@ will fire if the hostbot sends out corrected tag info or play stats
   cid: 708643411
 }
 ```
-### ftapi.events.on("newHistory", callback);
+### ftapi.events.on("newHistory", callback)
+### ftapi.events.on("tableChanged", callback)
+### ftapi.events.on("spotlightStateChanged", callback)
+### ftapi.events.on("playLimitChanged", callback)
+### ftapi.events.on("waitlistChanged", callback)
+### ftapi.events.on("newTheme", callback)
+### ftapi.events.on("danceStateChanged", callback)
+### ftapi.events.on("screenStateChanged", callback)
+### ftapi.events.on("colorsChanged", callback)
+### ftapi.events.on("loggedIn", callback)
+### ftapi.events.on("loggedOut", callback)
+### ftapi.events.on("authReconnected", callback)
+### ftapi.events.on("authDisconnected", callback)
+
+# actions
+### ftapi.actions.sendChat(txt, cardid)
+### ftapi.actions.logOut()
+### ftapi.actions.logIn()
+### ftapi.actions.unbanUser()
+### ftapi.actions.banUser()
+### ftapi.actions.getCard(cardid, callback)
+### ftapi.actions.getUserByName(username, callback)
+### ftapi.actions.getUserByID(userid, callback)
