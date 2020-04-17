@@ -102,5 +102,5 @@ Fires when user logs in, contains object with some data about user
 ### ftapi.lookup.userByName(username, callback)
 ### ftapi.lookup.userByID(userid, callback)
 ### ftapi.lookup.selectedList(callback)
-returns the listid of the selected playlist
+returns the listid of the currently selected playlist
 ### ftapi.lookup.allLists(callback)
