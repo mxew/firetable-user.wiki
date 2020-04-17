@@ -1,5 +1,8 @@
-## events
-### events.on("newChat")
+# getting started
+### ftapi.init()
+
+# events
+### ftapi.events.on("newChat")
 fires for every new chat message. callback returns data on the new chat message
 ```
 // example chat data
@@ -11,7 +14,7 @@ fires for every new chat message. callback returns data on the new chat message
   chatid: "-M582_7ryxq3bMD0oorx"
 }
 ```
-### events.on("usersChanged")
+### ftapi.events.on("usersChanged")
 fires every time the userlist changes. callback returns entire userlist.
 ```
 // example users list data
