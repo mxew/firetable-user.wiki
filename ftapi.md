@@ -99,4 +99,5 @@ callback contains the playlist
 ### ftapi.lookup.userByName(username, callback)
 ### ftapi.lookup.userByID(userid, callback)
 ### ftapi.lookup.selectedList(callback)
+returns the listid of the selected playlist
 ### ftapi.lookup.allLists(callback)
