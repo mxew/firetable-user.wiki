@@ -2,7 +2,7 @@
 ### ftapi.init()
 
 # events
-### ftapi.events.on("newChat")
+### ftapi.events.on("newChat", callback)
 fires for every new chat message. callback returns data on the new chat message
 ```
 // example chat data
@@ -14,7 +14,7 @@ fires for every new chat message. callback returns data on the new chat message
   chatid: "-M582_7ryxq3bMD0oorx"
 }
 ```
-### ftapi.events.on("usersChanged")
+### ftapi.events.on("usersChanged", callback)
 fires every time the userlist changes. callback returns entire userlist.
 ```
 // example users list data
@@ -35,3 +35,20 @@ fires every time the userlist changes. callback returns entire userlist.
                                  }
 }
 ```
+### ftapi.events.on("tagUpdate, callback)
+will fire if the hostbot sends out corrected tag info or play stats
+```
+// example tagUpdate data
+{
+  adamData: {
+              artist: "Tallsaint",
+              last_play: "2019-11-22T00:56:45.403Z",
+              last_play_dj: "Chris",
+              playcount: "5",
+              track_id: 41735,
+              track_name: "Model Effect"
+             },
+  cid: 708643411
+}
+```
+### ftapi.events.on("newHistory", callback);
