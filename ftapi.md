@@ -35,6 +35,24 @@ fires every time the userlist changes. callback returns entire userlist.
                                  }
 }
 ```
+### ftapi.events.on("newSong", callback)
+Will fire on every new song. Callback contains data about playing song
+```
+{
+  artist: "Jagwar Ma",
+  cid: "1vU6a7Haw78",
+  djid: "zc2ZsfVjZ1hlYMWtYRc9tXUG7ZJ3",
+  djname: "scytheria",
+  duration: 216,
+  image: "https://i.ytimg.com/vi/1vU6a7Haw78/mqdefault.jpg",
+  key: "-M2mTXNvadPMFi_Qed5D",
+  postedDate: 1359554375000,
+  started: 1587153700688,
+  title: "The Throw",
+  type: 1,
+  url: "https://www.youtube.com/watch?v=1vU6a7Haw78"
+}
+```
 ### ftapi.events.on("tagUpdate, callback)
 will fire if the hostbot sends out corrected tag info or play stats
 ```
