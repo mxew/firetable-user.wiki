@@ -78,6 +78,9 @@ will fire if the hostbot sends out corrected tag info or play stats
 ### ftapi.events.on("danceStateChanged", callback)
 ### ftapi.events.on("screenStateChanged", callback)
 ### ftapi.events.on("colorsChanged", callback)
+### ftapi.events.on("playlistChanged", callback)
+fires when the currently selected playlist is updated, or if a different playlist is selected
+callback contains the playlist
 ### ftapi.events.on("loggedIn", callback)
 ### ftapi.events.on("loggedOut", callback)
 ### ftapi.events.on("authReconnected", callback)
@@ -95,3 +98,5 @@ will fire if the hostbot sends out corrected tag info or play stats
 ### ftapi.lookup.card(cardid, callback)
 ### ftapi.lookup.userByName(username, callback)
 ### ftapi.lookup.userByID(userid, callback)
+### ftapi.lookup.selectedList(callback)
+### ftapi.lookup.allLists(callback)
