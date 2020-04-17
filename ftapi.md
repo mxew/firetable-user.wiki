@@ -1,7 +1,8 @@
-# getting started
+# ftapi
+## getting started
 ### ftapi.init()
 
-# events
+## events
 ### ftapi.events.on("newChat", callback)
 fires for every new chat message. callback returns data on the new chat message
 ```
@@ -83,14 +84,14 @@ will fire if the hostbot sends out corrected tag info or play stats
 ### ftapi.events.on("authReconnected", callback)
 ### ftapi.events.on("authDisconnected", callback)
 
-# actions
+## actions
 ### ftapi.actions.sendChat(txt, cardid [optional])
 ### ftapi.actions.logOut(errorCallback)
 ### ftapi.actions.logIn(errorCallback)
 ### ftapi.actions.unbanUser()
 ### ftapi.actions.banUser()
 
-# lookup
+## lookup
 ### ftapi.lookup.card(cardid, callback)
 ### ftapi.lookup.userByName(username, callback)
 ### ftapi.lookup.userByID(userid, callback)
