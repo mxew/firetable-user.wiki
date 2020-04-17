@@ -92,8 +92,10 @@ Fires when user logs in, contains object with some data about user
 ### ftapi.actions.switchList(listID)
 ### ftapi.actions.logOut(errorCallback)
 ### ftapi.actions.logIn(errorCallback)
-### ftapi.actions.unbanUser()
-### ftapi.actions.banUser()
+### ftapi.actions.unbanUser(userid)
+### ftapi.actions.banUser(userid)
+### ftapi.actions.modUser(userid)
+### ftapi.actions.unmodUser(userid)
 
 ## lookup
 ### ftapi.lookup.card(cardid, callback)
