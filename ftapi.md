@@ -79,7 +79,7 @@ will fire if the hostbot sends out corrected tag info or play stats
 ### ftapi.events.on("screenStateChanged", callback)
 ### ftapi.events.on("colorsChanged", callback)
 ### ftapi.events.on("playlistChanged", callback)
-fires when the currently selected playlist is updated, or if a different playlist is selected
+fires when the currently selected playlist is updated, or if a different playlist is selected.
 callback contains the playlist
 ### ftapi.events.on("loggedIn", callback)
 Fires when user logs in, contains object with some data about user
@@ -90,6 +90,11 @@ Fires when user logs in, contains object with some data about user
 ## actions
 ### ftapi.actions.sendChat(txt, cardid [optional])
 ### ftapi.actions.switchList(listID)
+### ftapi.actions.createList(listname)
+returns listID for created list
+### ftapi.actions.deleteList(listID)
+### ftapi.actions.addToList(type, name, cid, destListID)
+returns trackID for added track
 ### ftapi.actions.logOut(errorCallback)
 ### ftapi.actions.logIn(email, password, errorCallback)
 ### ftapi.actions.unbanUser(userid)
