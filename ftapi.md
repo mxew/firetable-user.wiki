@@ -95,8 +95,8 @@ returns listID for created list
 ### ftapi.actions.deleteList(listID)
 ### ftapi.actions.addToList(type, name, cid, destListID[optional])
 returns trackID for added track
-### ftapi.actions.moveTrackToTop(trackID, previewTrackID[optional])
-moves track to top of selected list. if you pass the trackID of a a currently playing preview track, it will its new position if it moves
+### ftapi.actions.moveTrackToTop(trackID, previewTrackID[optional], previewChangeCallback[optional)
+moves track to top of selected list. optionally, if you pass the trackID of a currently playing preview track, its new trackID will be returned in the callback
 ### ftapi.actions.logOut(errorCallback)
 ### ftapi.actions.logIn(email, password, errorCallback)
 ### ftapi.actions.resetPassword(email, errorCallback)
