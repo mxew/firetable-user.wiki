@@ -88,12 +88,12 @@ Fires when user logs in, contains object with some data about user
 ### ftapi.events.on("authDisconnected", callback)
 
 ## actions
-### ftapi.actions.sendChat(txt, cardid [optional])
+### ftapi.actions.sendChat(txt, cardid[optional])
 ### ftapi.actions.switchList(listID)
 ### ftapi.actions.createList(listname)
 returns listID for created list
 ### ftapi.actions.deleteList(listID)
-### ftapi.actions.addToList(type, name, cid, destListID)
+### ftapi.actions.addToList(type, name, cid, destListID[optional])
 returns trackID for added track
 ### ftapi.actions.logOut(errorCallback)
 ### ftapi.actions.logIn(email, password, errorCallback)
