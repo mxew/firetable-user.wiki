@@ -1,7 +1,6 @@
 ## getting started
 ### ftapi.init(firebaseConfig)
-inits firebase app, and starts firetable
-firebaseConfig should be an object containing with the following:
+Inits firebase app, and starts firetable. firebaseConfig should be an object containing with the following:
 ```
 var firebaseConfig = {
  apiKey: "xxxxxxxxxxxxxxxxxx",
