@@ -1,5 +1,14 @@
 ## getting started
-### ftapi.init()
+### ftapi.init(firebaseConfig)
+inits firebase app, and starts firetable
+firebaseConfig should be an object containing with the following:
+```
+var firebaseConfig = {
+ apiKey: "xxxxxxxxxxxxxxxxxx",
+ authDomain: "xxxxxxxxxxxxxxxxxx.firebaseapp.com",
+ databaseURL: "https://xxxxxxxxxxxxxxxxxx.firebaseio.com"
+};
+```
 
 ## events
 ### ftapi.events.on("newChat", callback)
