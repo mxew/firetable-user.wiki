@@ -107,6 +107,9 @@ returns trackID for added track
 moves track to top of selected list. optionally, if you pass the trackID of a currently playing preview track, its new trackID will be returned in the callback
 ### ftapi.actions.shuffleList(previewTrackID[optional], previewChangeCallback[optional)
 optionally, if you pass the trackID of a currently playing preview track, its new trackID will be returned in the callback
+### ftapi.actions.reorderList(arrayOfTrackIDs, previewTrackID[optional], previewChangeCallback[optional)
+`arrayOfTrackIDs` should be an array of the current track IDs of the currently selected list in the order you'd like to change them to.
+Optionally, if you pass the trackID of a currently playing preview track, its new trackID will be returned in the callback
 ### ftapi.actions.removeDuplicatesFromList()
 ### ftapi.actions.moveTrackToBottom(trackID)
 ### ftapi.actions.deletrTrack(trackID, callback[optional])
