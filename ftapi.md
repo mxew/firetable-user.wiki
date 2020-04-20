@@ -101,7 +101,7 @@ Fires when user logs in, contains object with some data about user
 ### ftapi.actions.createList(listname)
 returns listID for created list
 ### ftapi.actions.deleteList(listID)
-### ftapi.actions.addToList(type, name, cid, destListID[optional])
+### ftapi.actions.addToList(type, name, cid, destListID[optional], callback[optional])
 returns trackID for added track
 ### ftapi.actions.moveTrackToTop(trackID, previewTrackID[optional], previewChangeCallback[optional)
 moves track to top of selected list. optionally, if you pass the trackID of a currently playing preview track, its new trackID will be returned in the callback
