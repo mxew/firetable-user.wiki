@@ -111,7 +111,7 @@ optionally, if you pass the trackID of a currently playing preview track, its ne
 `arrayOfTrackIDs` should be an array of the current track IDs of the currently selected list in the order you'd like to change them to.
 Optionally, if you pass the trackID of a currently playing preview track, its new trackID will be returned in the callback
 ### ftapi.actions.removeDuplicatesFromList()
-### ftapi.actions.moveTrackToBottom(trackID)
+### ftapi.actions.moveTrackToBottom(trackID, callback[optional])
 ### ftapi.actions.deleteTrack(trackID, callback[optional])
 ### ftapi.actions.editTrackTag(trackID, cid, newTag)
 ### ftapi.actions.logOut(errorCallback)
