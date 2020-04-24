@@ -113,6 +113,7 @@ Optionally, if you pass the trackID of a currently playing preview track, its ne
 ### ftapi.actions.removeDuplicatesFromList()
 ### ftapi.actions.moveTrackToBottom(trackID, callback[optional])
 ### ftapi.actions.deleteTrack(trackID, callback[optional])
+### ftapi.actions.unflagTrack(trackID)
 ### ftapi.actions.editTrackTag(trackID, cid, newTag)
 ### ftapi.actions.logOut(errorCallback)
 ### ftapi.actions.logIn(email, password, errorCallback)
