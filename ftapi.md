@@ -10,7 +10,7 @@ var firebaseConfig = {
 ```
 
 ## events
-### ftapi.events.on("newChat", callback)
+### ftapi.events.on("newChat", callback(newChatData) )
 fires for every new chat message. callback returns data on the new chat message
 ```
 // example chat data
@@ -22,7 +22,7 @@ fires for every new chat message. callback returns data on the new chat message
   chatid: "-M582_7ryxq3bMD0oorx"
 }
 ```
-### ftapi.events.on("usersChanged", callback)
+### ftapi.events.on("usersChanged", callback(data) )
 fires every time the userlist changes. callback returns entire userlist.
 ```
 // example users list data
@@ -43,7 +43,7 @@ fires every time the userlist changes. callback returns entire userlist.
                                  }
 }
 ```
-### ftapi.events.on("newSong", callback)
+### ftapi.events.on("newSong", callback(data) )
 Will fire on every new song. Callback contains data about playing song
 ```
 {
@@ -61,7 +61,7 @@ Will fire on every new song. Callback contains data about playing song
   url: "https://www.youtube.com/watch?v=1vU6a7Haw78"
 }
 ```
-### ftapi.events.on("tagUpdate, callback)
+### ftapi.events.on("tagUpdate, callback(data) )
 will fire if the hostbot sends out corrected tag info or play stats
 ```
 // example tagUpdate data
@@ -77,19 +77,19 @@ will fire if the hostbot sends out corrected tag info or play stats
   cid: 708643411
 }
 ```
-### ftapi.events.on("newHistory", callback)
-### ftapi.events.on("tableChanged", callback)
-### ftapi.events.on("spotlightStateChanged", callback)
-### ftapi.events.on("playLimitChanged", callback)
-### ftapi.events.on("waitlistChanged", callback)
-### ftapi.events.on("newTheme", callback)
-### ftapi.events.on("danceStateChanged", callback)
-### ftapi.events.on("screenStateChanged", callback)
-### ftapi.events.on("colorsChanged", callback)
-### ftapi.events.on("playlistChanged", callback)
+### ftapi.events.on("newHistory", callback(newHistoryData) )
+### ftapi.events.on("tableChanged", callback(data) )
+### ftapi.events.on("spotlightStateChanged", callback(spotlightPosition) )
+### ftapi.events.on("playLimitChanged", callback(playLimit) )
+### ftapi.events.on("waitlistChanged", callback(waitlistData) )
+### ftapi.events.on("newTheme", callback(theme) )
+### ftapi.events.on("danceStateChanged", callback(danceBool) )
+### ftapi.events.on("screenStateChanged", callback(screenBool) )
+### ftapi.events.on("colorsChanged", callback(colorData) )
+### ftapi.events.on("playlistChanged", callback(playlistData, listID) )
 fires when the currently selected playlist is updated, or if a different playlist is selected.
-callback contains the playlist
-### ftapi.events.on("loggedIn", callback)
+callback contains the playlist and the listID
+### ftapi.events.on("loggedIn", callback(userData) )
 Fires when user logs in, contains object with some data about user
 ### ftapi.events.on("loggedOut", callback)
 ### ftapi.events.on("authReconnected", callback)
