@@ -120,7 +120,7 @@ Changes username of currently logged in user. Error callback fires if username i
 ### ftapi.actions.logOut(errorCallback)
 ### ftapi.actions.logIn(email, password, errorCallback)
 ### ftapi.actions.resetPassword(email, errorCallback)
-### ftapi.actions.signUp(email, password, errorCallback)
+### ftapi.actions.signUp(email, password, username, errorCallback)
 ### ftapi.actions.unbanUser(userid)
 ### ftapi.actions.banUser(userid)
 ### ftapi.actions.modUser(userid)
