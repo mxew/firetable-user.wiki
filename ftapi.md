@@ -1,4 +1,6 @@
 ## getting started
+### dependencies
+* firebase (realtime database and auth libraries)
 ### ftapi.init(firebaseConfig)
 Inits firebase app, and starts firetable. firebaseConfig should be an object containing with the following:
 ```
