@@ -117,6 +117,8 @@ Optionally, if you pass the trackID of a currently playing preview track, its ne
 ### ftapi.actions.moveTrackToBottom(trackID, callback[optional])
 ### ftapi.actions.deleteTrack(trackID, callback[optional])
 ### ftapi.actions.unflagTrack(trackID)
+### ftapi.actions.blockUser(username, callback(responseString) )
+### ftapi.actions.unblockUser(username, callback(responseString) )
 ### ftapi.actions.editTrackTag(trackID, cid, newTag)
 ### ftapi.actions.changeName(newNameString, callback)
 Changes username of currently logged in user. Callback contains error string if username is taken or is invalid. (All usernames must range between 1 and 22 characters in length and contain only numbers 0-9, letters from a-z, and underscores). If no error string passed in callback, name change was a success!
