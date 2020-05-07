@@ -91,6 +91,7 @@ will fire if the hostbot sends out corrected tag info or play stats
 ### ftapi.events.on("playlistChanged", callback(playlistData, listID) )
 fires when the currently selected playlist is updated, or if a different playlist is selected.
 callback contains the playlist and the listID
+### ftapi.events.on("blockedUsersChanged", callback(blockedUsers) )
 ### ftapi.events.on("loggedIn", callback(userData) )
 Fires when user logs in, contains object with some data about user
 ### ftapi.events.on("loggedOut", callback)
