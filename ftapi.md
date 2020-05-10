@@ -24,6 +24,9 @@ fires for every new chat message. callback returns data on the new chat message
   chatid: "-M582_7ryxq3bMD0oorx"
 }
 ```
+### ftapi.events.on("userJoined", callback(userData) )
+### ftapi.events.on("userLeft", callback(userData) )
+### ftapi.events.on("userChanged", callback(userData) )
 ### ftapi.events.on("usersChanged", callback(data) )
 fires every time the userlist changes. callback returns entire userlist.
 ```
