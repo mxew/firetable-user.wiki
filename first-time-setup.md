@@ -16,7 +16,7 @@ These steps assume you already have git and node.js installed locally.
 * hit publish
 
 ## front end configs
-* git clone https://github.com/mxew/firetable-user.git
+* `git clone https://github.com/mxew/firetable-user.git`
 * make a copy of config.js.example (found at root of firetable-user)
 * rename copy to config.js
 * edit contents of config.js with your own configs/api keys
@@ -39,7 +39,7 @@ These steps assume you already have git and node.js installed locally.
 * for your own account, add a child named `supermod` with value `true` (SIDE NOTE! Currently, this is the only way to assign supermods. You can do this in the future to create additional admins. Regular mods can be assigned in the firetable chat by a supermod typing `/mod username`.
 
 ## setting up hostbot
-* git clone https://github.com/mxew/firetable-hostbot.git
+* `git clone https://github.com/mxew/firetable-hostbot.git`
 * cd to created directory and npm install to get dependencies
 * make copy of .env.example, rename to .env, add in your api keys and the bot's firetable login credentials (use the firetable login credentials you set up earlier for the `FIRETABLE_USER` and `FIRETABLE_PASS` fields).
 * ADAM_URL, LASTFM_SESSIONKEY, and LASTFM_APIKEY are optional. Remove/don't set these if you aren't using them. (The last.fm creds are for scrobbling all room plays to a last.fm account, and ADAM_URL is an Indie Discotheque specific feature)
