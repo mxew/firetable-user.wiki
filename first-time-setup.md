@@ -1,11 +1,12 @@
 ## create new firebase project
-* make a new Firebase project to use for your firetable room
+* [make a new Firebase project to use for your firetable room](https://console.firebase.google.com/)
 
 ## firebase authentication
 * enable email/password sign in method
 
 ## firebase realtime database
-* create database
+* switch to "Realtime Database" in the Firebase console
+* select create database
 * select either test or locked mode (we're about to set our own rules anyways)
 * switch to the "rules" tab and replace the existing JSON content with the entire JSON file found [here](https://github.com/mxew/firetable-hostbot/blob/master/firebase-rules.json).
 * hit publish
@@ -17,13 +18,13 @@
 * edit contents of config.js with your own configs/api keys
 * make sure your config.js file is located at the root of your front end (same level as index.html)
 
-## set up login for hostbot
-* we need a firetable login for your hostbot to use. navigate to your new firetable site in a web browser to make an account.
+## set up firetable user login for hostbot
+* we need a firetable login for your hostbot to use. navigate to your new firetable site (you can navigate to index.html locally if you haven't deployed the front end to a webhost yet) in a web browser to make an account.
 * at this stage, it should say Loading firetable... at the top of the page, but the sign up form will already work. choose an email address, username (this will be the bot's username), and password.
 * you can use the importer to import a playlist for your bot user to use (with the !upbot and !downbot commands). you can also log back in as the bot user later to do this.
 * make note of the email you password you chose for the bot, and log out
 
-## set up your own admin account
+## set up your own firetable user login
 * follow the previous steps to set up an additional account for yourself
 
 ## set hostbot and supermod roles
