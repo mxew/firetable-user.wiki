@@ -1,3 +1,6 @@
+## introduction
+These steps assume you already have git and node.js installed locally.
+
 ## create new firebase project
 * [make a new Firebase project to use for your firetable room](https://console.firebase.google.com/)
 
@@ -46,3 +49,9 @@
 * with the hostbot running, you should now see the hostbot show up in the users list (with the ROBOT role)
 * type !addme in chat. the bot will then kick you off the table for not having any tracks in your queue, but this step initializes the rest of the realtime db. you should now see the "Nothing is playing" message in place of the "Firetable Loading..." message. 
 * setup is complete!
+
+## hosting
+### front end (firetable-user)
+The front end is all static files! You can host this anywhere that hosts static files (github pages, firebase hosting, traditional shared webhost)
+### hostbot (firetable-hostbot)
+This can be hosted locally on a machine with node.js installed, or any hosting provider with node.js support (Heroku free dynos work great!)
