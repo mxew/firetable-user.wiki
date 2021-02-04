@@ -11,6 +11,7 @@
 * hit publish
 
 ## front end configs
+* git clone https://github.com/mxew/firetable-user.git
 * make a copy of config.js.example (found at root of firetable-user)
 * rename copy to config.js
 * edit contents of config.js with your own configs/api keys
