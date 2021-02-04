@@ -5,10 +5,11 @@ These steps assume you already have git and node.js installed locally.
 * [make a new Firebase project to use for your firetable room](https://console.firebase.google.com/)
 
 ## firebase authentication
+* switch to "Authentication" under the "Build" menu in the Firebase console
 * enable email/password sign in method
 
 ## firebase realtime database
-* switch to "Realtime Database" in the Firebase console
+* switch to "Realtime Database" under the "Build" menu in the Firebase console
 * select create database
 * select either test or locked mode (we're about to set our own rules anyways)
 * switch to the "rules" tab and replace the existing JSON content with the entire JSON file found [here](https://github.com/mxew/firetable-hostbot/blob/master/firebase-rules.json).
