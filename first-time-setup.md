@@ -1,7 +1,10 @@
-## authentication
+## create new firebase project
+* make a new Firebase project to use for your firetable room
+
+## firebase authentication
 * enable email/password sign in method
 
-## realtime database
+## firebase realtime database
 * create database
 * select either test or locked mode (we're about to set our own rules anyways)
 * switch to the "rules" tab and replace the existing JSON content with the entire JSON file found [here](https://github.com/mxew/firetable-hostbot/blob/master/firebase-rules.json).
@@ -23,7 +26,7 @@
 * follow the previous steps to set up an additional account for yourself
 
 ## set hostbot and supermod roles
-* for this step, open the [https://console.firebase.google.com/](Firebase Console), and navigate to the Realtime Database section for your project
+* for this step, open the [Firebase Console](https://console.firebase.google.com/), and navigate to the Realtime Database section for your project
 * under the data tab, you should see some data has already been populated.
 * expand the `users` data tree to find the listings for both yourself and the hostbot user accounts
 * for the hostbot account, add a child named `hostbot` with value `true` (don't give anyone else this role... ever. there should only be one hostbot account.)
