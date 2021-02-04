@@ -11,7 +11,7 @@ These steps assume you already have git and node.js installed locally.
 ## firebase realtime database
 * switch to "Realtime Database" under the "Build" menu in the Firebase console
 * select create database
-* select either test or locked mode (we're about to set our own rules anyways)
+* select either test or locked mode (doesn't matter what you pick here... we're about to set our own rules anyways)
 * switch to the "rules" tab and replace the existing JSON content with the entire JSON file found [here](https://github.com/mxew/firetable-hostbot/blob/master/firebase-rules.json).
 * hit publish
 
