@@ -19,7 +19,7 @@ These steps assume you already have git and node.js installed locally.
 * `git clone https://github.com/mxew/firetable-user.git`
 * make a copy of config.js.example (found at root of firetable-user)
 * rename copy to config.js
-* edit contents of config.js with your own configs/api keys
+* edit contents of config.js with [your own configs/api keys](https://github.com/mxew/firetable-user/wiki/firebase-config-settings)
 * make sure your config.js file is located at the root of your front end (same level as index.html)
 
 ## set up firetable user login for hostbot
