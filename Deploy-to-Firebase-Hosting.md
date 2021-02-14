@@ -1,4 +1,4 @@
-When you get to the Hosting Setup section of `firebase init` in the Firebase CLI, be sure to answer the questions as follows:
+You can follow [Firebase's official Firebase Hosting docs](https://firebase.google.com/docs/hosting/quickstart) to utilize Firebase's free static hosting for your firetable site. When you get to the Hosting Setup section of `firebase init` in the Firebase CLI, be sure to answer the questions as follows:
 
 ```
 === Hosting Setup
