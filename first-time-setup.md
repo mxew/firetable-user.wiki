@@ -53,6 +53,6 @@ These steps assume you already have git and node.js installed locally.
 
 ## hosting
 ### front end (firetable-user)
-The front end is all static files! You can host this anywhere that hosts static files (github pages, firebase hosting, traditional shared webhost)
+The front end is all static files! You can host this anywhere that hosts static files (github pages, [firebase hosting](https://github.com/mxew/firetable-user/wiki/Deploy-to-Firebase-Hosting), traditional shared webhost)
 ### hostbot (firetable-hostbot)
 This can be hosted locally on a machine with node.js installed, or any hosting provider with node.js support (Heroku free dynos work great!)
