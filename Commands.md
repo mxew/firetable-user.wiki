@@ -43,6 +43,5 @@
 - /shrug - Chats a shrug emoticon.
 - /tableflip - Chats a table flip emoticon.
 - /unflip - Chats a table unflip emoticon.
-
 - /mod [username] - Supermod command to promote someone to "Mod".
 - /unmod [username] - Supermod command to demote someone.
