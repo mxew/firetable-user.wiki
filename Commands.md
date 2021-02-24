@@ -31,9 +31,9 @@
 
 ### Miscellaneous
 
-!wait - wait
-!link - Prints the YouTube/Soundcloud link for the current track to chat.
-!dance - Makes the DJs on the stand dance. Only works after someone gifts the DJ a trading card.
+- !wait - wait
+- !link - Prints the YouTube/Soundcloud link for the current track to chat.
+- !dance - Makes the DJs on the stand dance. Only works after someone gifts the DJ a trading card.
 
 
 ## Local Commands
