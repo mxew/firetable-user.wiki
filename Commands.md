@@ -11,7 +11,7 @@
 ### Theme Commands
 
 - !theme - Get the current room theme.
-- !suggest [theme suggestion] - Suggest a new room theme. Hostbot will run a timed poll to vote on the suggestion. Users chat "1" to vote yes. If the poll gets 4 or more "yes", the suggestion will become the new room theme.
+- !suggest [theme suggestion] - Suggest a new room theme. Hostbot will run a timed poll to vote on the suggestion. Users chat "1" to vote yes. If the poll gets 4 or more "1" votes, the suggestion will become the new room theme.
 - !settheme [new theme] - Supermod command to set the theme without running a poll.
 
 ### Trading Cards
