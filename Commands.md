@@ -26,6 +26,7 @@
 - !downbot - Remove the Hostbot from the DJ stand.
 - !add [username] - Add a user in the roomlist to the DJ stand.
 - !remove [username] - Remove a DJ from the DJ stand.
+- !skip - Skips the currently playing song.
 - !screen / !screendown - Mod command to turn on the video screen for anyone who has "screen sync" turned on in setthings.
 - !killscreen / !screenup - Mod command to turn off the video screen for anyone who has "screen sync" turned on in setthings.
 
