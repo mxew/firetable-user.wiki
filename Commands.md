@@ -1,4 +1,4 @@
-## hostbot commands
+## Hostbot Commands
 
 ### DJ Commands
 
