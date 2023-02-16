@@ -83,6 +83,7 @@ will fire if the hostbot sends out corrected tag info or play stats
 }
 ```
 ### ftapi.events.on("newHistory", callback(newHistoryData) )
+### ftapi.events.on("newNewMusic", callback(newNewMusicData) )
 ### ftapi.events.on("tableChanged", callback(data) )
 ### ftapi.events.on("spotlightStateChanged", callback(spotlightPosition) )
 ### ftapi.events.on("playLimitChanged", callback(playLimit) )
